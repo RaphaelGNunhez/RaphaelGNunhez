@@ -4,11 +4,9 @@
 
 ## 👋 Hello, I'm Raphael!
 
-I'm a Systems Analysis and Development student at **FATEC Guarulhos**.  
-Currently working as an intern using **C#** and **MySQL**, while studying **Java** and **MySQL** at university.
+I graduated in Systems Analysis and Development from FATEC Guarulhos.
 
-I'm passionate about technology and always looking for new challenges to improve my skills.  
-I love coding and solving problems!
+I have experience in IT and information security, and I've worked with software development, databases and IT infrastructure. Right now I'm focusing on Java and Spring Boot for backend development, and I'm building projects to practice.
 
 </td>
 <td>
@@ -20,16 +18,41 @@ I love coding and solving problems!
 ---
   
 ## 🧠 My Knowledge
-
 Tools and technologies I’ve explored through studies, internships, and small development projects.
 <div style="display: inline_block"><br>
-  <img align="center" alt="Rapha-Java" height="60" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg">
-  <img align="center" alt="Rapha-MySql" height="60" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg">
-  <img align="center" alt="Rapha-HTML" height="60" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg">
-  <img align="center" alt="Rapha-Csharp" height="60" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg">
-  <img align="center" alt="Rapha-Cplusplus" height="60" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" />
-  <img align="center" alt="Raphael-JS" height="60" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
+
+Programming Languages
+
+<img align="center" alt="Rapha-Java" height="60" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg">
+<img align="center" alt="Rapha-Csharp" height="60" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg">
+<img align="center" alt="Rapha-Cplusplus" height="60" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" />
+<img align="center" alt="Raphael-JS" height="60" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
+
+<br>Backend Development
+
+<img align="center" alt="Rapha-Spring" height="60" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" />  
+
+<br>Desktop
+
+**JavaFX**
+
+Web Development
+
+<img align="center" alt="Rapha-HTML" height="60" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg">
+<img align="center" alt="Rapha-CSS" height="60" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-plain-wordmark.svg" />
           
+<br>Databases
+
+<img align="center" alt="Rapha-MySql" height="60" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg" />      
+<img align="center" alt="Rapha-Postgree" height="60" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original-wordmark.svg" />
+          
+<br>Tools & Plataforms
+
+<img align="center" alt="Rapha-Git" height="60" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
+<img align="center" alt="Rapha-GitHub" height="60" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original-wordmark.svg" />
+<img align="center" alt="Rapha-Maven" height="60" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/maven/maven-original-wordmark.svg" />
+          
+
 </div>
 
 ---
